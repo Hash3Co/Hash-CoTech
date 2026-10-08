@@ -1,11 +1,11 @@
-# Vireotech - Website Development Services
+# Hash & Co - Website Development Services
 
 > *"Modern Websites for Modern People"*
 > *"Smart, Sleek, Scalable"*
 
-## 🌟 About Vireotech
+## 🌟 About Hash & Co 
 
-Vireotech is a digital firm specializing in creating modern, responsive websites for individuals, small businesses, and startups. We focus on delivering high-quality web solutions using cutting-edge technologies like React, HTML, and JavaScript.
+Hash & Co is a digital firm specializing in creating modern, responsive websites for individuals, small businesses, and startups. We focus on delivering high-quality web solutions using cutting-edge technologies like React, HTML, and JavaScript.
 
 ## 🚀 Services
 
@@ -81,7 +81,7 @@ Ready to build your modern website? Here's how to work with us:
 - Website: [Your Website URL]
 - LinkedIn: [Your LinkedIn Profile]
 
-## 🤝 Why Choose Vireotech?
+## 🤝 Why Choose Hash & Co?
 
 - **Modern Technology** - Using the latest web development frameworks
 - **Responsive Design** - Works perfectly on all devices
