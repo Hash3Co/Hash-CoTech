@@ -6,7 +6,7 @@ export function PrivacyPolicy() {
         <p className="last-updated">Last updated: December 2025</p>
 
         <p>
-          VireoTech (“we”, “our”, or “us”) is committed to protecting your privacy.
+          Hash & Co is committed to protecting your privacy.
           This Privacy Policy explains how we collect, use, and safeguard your
           information when you use our website or services.
         </p>
@@ -51,8 +51,8 @@ export function PrivacyPolicy() {
 
         <h2>7. Contact</h2>
         <p>
-          Email: <strong>khoasehashatsi40@gmail.com</strong><br />
-          Phone: <strong>+266 6249 8690</strong>
+          Email: <strong>Hash3Co@gmail.com</strong><br />
+          Phone: <strong>+266 6249 8690 / +266 5950 7232</strong>
         </p>
       </div>
     </section>

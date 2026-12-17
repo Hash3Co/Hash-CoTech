@@ -1,6 +1,6 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
-import { Check, Code, Smartphone, ShoppingCart, Palette, Wrench, Server, Workflow, Coins, Database, ShieldCheck } from 'lucide-react';
+import { Check, Code, Smartphone, ShoppingCart, Palette, Server, Workflow, Coins, Database, ShieldCheck } from 'lucide-react';
 
 
 export function ServicePage() {
@@ -229,24 +229,6 @@ export function ServicePage() {
               <button className="maintenance-button">Subscribe Now</button>
             </div>
           ))}
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="cta-section">
-        <div className="cta-content">
-          <h2 className="cta-title">Ready to Start Your Project?</h2>
-          <p className="cta-text">
-            Contact us for a free consultation on your specific needs.
-          </p>
-          <div className="cta-buttons">
-            <a
-              href="tel:62498690"
-              className="secondary-button"
-            >
-              Schedule Call
-            </a>
-          </div>
         </div>
       </section>
     </div>

@@ -1,4 +1,3 @@
-import { NavLink } from "react-router-dom";
 import { Award, Clock, Users, Target, Shield, Lightbulb } from 'lucide-react';
 
 export function AboutPage() {
@@ -59,11 +58,11 @@ export function AboutPage() {
     <div className="about-page" id="about">
       <div className="container">
         {/* Hero Section */}
-        <h1>About Vireotech</h1>
+        <h1>About Hash & Co Technologies</h1>
         <div className="about-content">
           <div className="about-text">
             <p>
-              Vireotech is a modern web and systems development company focused on creating
+              Hash & Co is a modern web and systems development company focused on creating
               clean, fast, and high-performing digital solutions. I specialize in helping
               individuals, small businesses, and growing brands establish a strong, reliable
               online presence.
@@ -83,9 +82,10 @@ export function AboutPage() {
               to long-term value.
             </p>
           </div>
+
           <div className="about-image">
             <div className="why-choose-card">
-              <h3>Why Choose Vireotech?</h3>
+              <h3>Why Choose Hash & Co?</h3>
               <ul>
                 <li>
                   <Award className="icon" />
@@ -180,7 +180,7 @@ export function AboutPage() {
 
         {/* Graduate Advantage */}
         <div className="section advantage-section">
-          <h2>The Vireotech Advantage</h2>
+          <h2> Hash & Co Advantage</h2>
           <div className="advantage-grid">
             <div className="advantage-card">
               <div className="advantage-emoji">⚡</div>
@@ -208,15 +208,6 @@ export function AboutPage() {
             </div>
         </div>
 
-        </div>
-
-        {/* CTA */}
-        <div className="cta-section">
-          <h2>Ready to Work Together?</h2>
-          <p>Let's discuss how I can help bring your digital vision to life</p>
-          <NavLink to="/contact" className="cta-button">
-            Start Your Project
-          </NavLink>
         </div>
       </div>
     </div>

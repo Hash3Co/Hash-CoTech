@@ -32,7 +32,7 @@ We serve a diverse range of clients including:
 ## 💻 Tech Stack & Tools
 
 ### Development
-- **Code Editor**: VS Code
+- **Code Editor**: VS Code, Webstorm 
 - **Frontend**: React, HTML5, CSS3, JavaScript (ES6+)
 - **Design**: Figma, Penpot
 
@@ -76,8 +76,8 @@ Ready to build your modern website? Here's how to work with us:
 ## 📧 Contact Information
 
 **Get in touch to discuss your project:**
-- Email: [Your Email]
-- Phone: [Your Phone]
+- Email: Hash3Co@gmail.com
+- Phone: +266 62498690
 - Website: [Your Website URL]
 - LinkedIn: [Your LinkedIn Profile]
 

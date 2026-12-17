@@ -1,5 +1,5 @@
 import { Navbar } from "./Navbar";
-import logo from "../../assets/Images/logo.png.png";
+import logo from "../../assets/Images/logo.png";
 
 export function Header() {
   const handleLogoError = (e) => {
@@ -32,7 +32,7 @@ export function Header() {
             
             {/* Logo Text */}
             <div className="logo-text">
-              <h1 className="logo-title">Vireotech</h1>
+              <h1 className="logo-title">Hash & Co Technologies</h1>
               <span className="logo-tagline">Smart, Sleek, Scalable</span>
             </div>
           </div>

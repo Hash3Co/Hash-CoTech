@@ -15,9 +15,9 @@ export function Navbar() {
 
   const navItems = [
     { path: "/", name: "Home" },
-    { path: "/service", name: "Service" },
-    { path: "/portfolio", name: "Portfolio" },
     { path: "/about", name: "About" },
+    { path: "/portfolio", name: "Portfolio" },
+    { path: "/Service", name: "Services" },
     { path: "/contact", name: "Contact" },
   ];
 

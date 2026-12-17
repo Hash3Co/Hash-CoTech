@@ -21,8 +21,8 @@ export function ContactPage() {
                   <Mail size={24} />
                 </div>
                 <h3>Email Us</h3>
-                <a href="mailto:Khoasehashatsi40@gmail.com">
-                  Khoasehashatsi40@gmail.com
+                <a href="mailto:hash3Co@gmail.com">
+                  Hash3Co@gmail.com
                 </a>
                 <p className="card-description">Drop us a line anytime</p>
               </div>
@@ -32,8 +32,8 @@ export function ContactPage() {
                   <Phone size={24} />
                 </div>
                 <h3>Call Us</h3>
-                <a href="tel:+26662498690">
-                  (266) 6249 8690
+                <a href="tel:+26659507232">
+                  (266) 5950 7232
                 </a>
                 <p className="card-description">Mon-Fri, 9am-5pm</p>
               </div>
@@ -48,15 +48,15 @@ export function ContactPage() {
               </div>
             </div>
 
+          </div>
+
+          {/* Contact Form */}
+          <div className="form-section">
             <div className="cta-box">
               <Send size={32} />
               <h3>Ready to Start Your Project?</h3>
               <p>Fill out the form and we'll get back to you within 24 hours.</p>
             </div>
-          </div>
-
-          {/* Contact Form */}
-          <div className="form-section">
             <ContactForm />
           </div>
         </div>

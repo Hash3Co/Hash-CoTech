@@ -37,19 +37,19 @@ export function Services() {
   const packages = [
     {
       name: "Starter Website",
-      price: "R5,500",
+      price: "R5,500 - R 7, 000",
       description: "Perfect for small businesses getting online",
       popular: false
     },
     {
       name: "Business Website",
-      price: "R12,000",
+      price: "R8,000 - R15,000",
       description: "Comprehensive solution for growing businesses",
       popular: true
     },
     {
       name: "E-commerce Website",
-      price: "R22,500",
+      price: "R18, 000 - R25,500",
       description: "Complete online store solution",
       popular: false
     },

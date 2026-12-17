@@ -6,13 +6,13 @@ export function TermsOfService() {
         <p className="last-updated">Last updated: December 2025</p>
 
         <p>
-          By using VireoTech’s website or services, you agree to the following
+          By using Hash & Co Technologies' website or services, you agree to the following
           terms and conditions.
         </p>
 
         <h2>1. Services</h2>
         <p>
-          VireoTech provides web development, system development, maintenance,
+          Hash & Co provides web development, application & system development, maintenance,
           hosting assistance, and technical consulting services. Project scope,
           pricing, and timelines are agreed upon before work begins.
         </p>
@@ -33,7 +33,7 @@ export function TermsOfService() {
         <h2>4. Intellectual Property</h2>
         <p>
           Upon full payment, ownership of the final product is transferred to
-          the client. VireoTech may display completed work in its portfolio.
+          the client. Hash & Co may display completed work in its portfolio.
         </p>
 
         <h2>5. Revisions</h2>
@@ -44,7 +44,7 @@ export function TermsOfService() {
 
         <h2>6. Limitation of Liability</h2>
         <p>
-          VireoTech is not liable for losses caused by third-party services,
+          Hash & Co Tech is not liable for losses caused by third-party services,
           hosting providers, or misuse of delivered systems.
         </p>
 
@@ -61,8 +61,8 @@ export function TermsOfService() {
 
         <h2>9. Contact</h2>
         <p>
-          Email: <strong>khoasehashatsi40@gmail.com</strong><br />
-          Phone: <strong>+266 6249 8690</strong>
+          Email: <strong>Hash3Co@gmail.com</strong><br />
+          Phone: <strong>+266 6249 8690 / +266 5950 7232</strong>
         </p>
       </div>
     </section>

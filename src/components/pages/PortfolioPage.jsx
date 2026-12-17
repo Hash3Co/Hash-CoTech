@@ -1,4 +1,4 @@
-import { Portfolio } from "../sections/Portfolio";
+import { Portfolio } from "../sections/index.js";
 
 export function PortfolioPage() {
   return (

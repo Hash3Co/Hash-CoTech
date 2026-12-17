@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { motion } from "framer-motion";
+import { motion} from "framer-motion";
 
 export function ContactForm() {
   const [formData, setFormData] = useState({
